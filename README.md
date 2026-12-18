@@ -89,9 +89,11 @@ Nothing else is needed: FXPanel is a single extension file.
 - Actions → Show action list → search for **FXPanel: Show/hide panel** → double-click to run
 - Optionally assign a keyboard shortcut or add it to a toolbar (right-click a toolbar button → Customize toolbar)
 
-The Windows build is brand new — if something is off, please report it in the [forum thread](https://forum.cockos.com/showthread.php?p=2948561).
 
-Prefer ReaPack, or need the older script version (Linux)? See [INSTALL_REAPACK.md](INSTALL_REAPACK.md).
+### Notes
+
+- The Windows build is brand new — if something is off, please report it in the [forum thread](https://forum.cockos.com/showthread.php?p=2948561).
+- Prefer ReaPack, or need the older script version (Linux)? See [INSTALL_REAPACK.md](INSTALL_REAPACK.md).
 
 
 ## Updates

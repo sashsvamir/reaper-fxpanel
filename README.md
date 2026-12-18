@@ -90,7 +90,7 @@ Prefer ReaPack, or need the older script version (Linux)? See [INSTALL_REAPACK.m
 
 ## Updates
 
-FXPanel checks for a new version once a day by downloading the public package index from this repository — nothing is sent. When an update is out, an update icon (two circular arrows) appears in the panel's menu bar next to the ♥: click it for the download link — replace the file in `UserPlugins` with the new one and restart REAPER. (Installed through ReaPack? The same icon updates it in one click.)
+FXPanel checks for a new version once a day by asking GitHub for the number of the latest release of this repository — nothing about you or your setup is sent. When an update is out, an update icon (two circular arrows) appears in the panel's menu bar next to the ♥: click it for the download link — replace the file in `UserPlugins` with the new one and restart REAPER. (Installed through ReaPack? The same icon updates it in one click.)
 
 
 ## Usage statistics

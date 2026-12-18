@@ -67,7 +67,7 @@ Attach a custom image to each button (JPEG/PNG supported), or choose from built-
 ## Requirements
 
 - **REAPER 7+**
-- **ReaImGui** extension — install it first via ReaPack (step 1 below)
+- **ReaImGui** extension — install it first via ReaPack (step 2 below). Not needed for the [native version](#native-version-new).
 
 
 ## Install
@@ -84,6 +84,16 @@ https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/index.xml
 **4. Install FXPanel** — Extensions → ReaPack → Browse packages → search for **FXPanel** → Install → restart REAPER.
 
 **5. Open the panel** — Actions → Show action list → search for **FXPanel** → double-click to run. Optionally assign a keyboard shortcut or add it to a toolbar (right-click a toolbar button → Customize toolbar).
+
+
+## Native version (new)
+
+FXPanel is now also available as a native REAPER extension with its own window — it does not need ReaImGui.
+
+- **macOS 11+** (Apple silicon and Intel) and **Windows 10/11 (64-bit)**. The Windows build is brand new — if something is off, please report it in the [forum thread](https://forum.cockos.com/showthread.php?p=2948561).
+- It uses the same buttons, settings and supporter license as the script version, so you can have both installed and switch between them.
+
+**Install:** do steps 1 and 3 above, then Extensions → ReaPack → Browse packages → search for **FXPanel** → install **FXPanel for Reaper (native)** → restart REAPER → run the action **FXPanel: Show/hide panel**.
 
 
 ## Updates

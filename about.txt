@@ -1,6 +1,8 @@
-title: FXPanel for Reaper
+title: FXPanel for Reaper (script version)
 
 intro: Quick-access floating panel for adding your favorite FX to tracks in REAPER — drag-and-drop layout, per-button images, and a built-in FX browser.
+
+note: This is the older script version. On macOS and Windows, install the package **FXPanel for Reaper** (type: Extension) instead — the native version does not need ReaImGui and uses the same buttons and settings.
 
 section!: Requirements
 **ReaImGui** extension (free) — install via ReaPack: Browse packages > search _ReaImGui_ > Install > restart REAPER.

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <index version="1" name="FXPanel">
   <category name="FXPanel">
-    <reapack name="FXPanel.lua" type="script" desc="FXPanel for Reaper">
-      <version name="1.0.18" author="Alexander Shchukin" time="2026-12-18T10:41:46Z">
+    <reapack name="FXPanel.lua" type="script" desc="FXPanel for Reaper (script version)">
+      <version name="1.0.18" author="Alexander Shchukin" time="2026-12-18T10:49:46Z">
         <source main="main">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel.lua</source>
         <source file="dist/Data/main.lua">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/dist/Data/main.lua</source>
         <source file="FXPanel_defaults/comp.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/comp.jpg</source>
@@ -24,8 +24,9 @@
       <metadata>
         <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}}
 \widowctrl\hyphauto
-{\pard \ql \f0 \sa180 \li0 \fi0 \b \fs32 FXPanel for Reaper\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \b \fs32 FXPanel for Reaper (script version)\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 Quick-access floating panel for adding your favorite FX to tracks in REAPER \emdash  drag-and-drop layout, per-button images, and a built-in FX browser.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 This is the older script version. On macOS and Windows, install the package {\b FXPanel for Reaper\b0} (type: Extension) instead \emdash  the native version does not need ReaImGui and uses the same buttons and settings.\par}
 {\pard \ql \f0 \sb240 \sa120 \li0 \fi0 \b \fs30 Requirements\fs24\b0\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 {\b ReaImGui\b0} extension (free) \emdash  install via ReaPack: Browse packages > search {\i ReaImGui\i0} > Install > restart REAPER.\par}
 {\pard \ql \f0 \sb240 \sa120 \li0 \fi0 \b Features\b0\par}
@@ -40,8 +41,8 @@
         <link rel="website">https://9938631577640.gumroad.com/l/gkkgxj?utm_source=reapack&amp;utm_medium=about</link>
       </metadata>
     </reapack>
-    <reapack name="reaper_fxpanel.ext" type="extension" desc="FXPanel for Reaper (native)">
-      <version name="2.0.0" author="Alexander Shchukin" time="2026-12-18T10:41:46Z">
+    <reapack name="reaper_fxpanel.ext" type="extension" desc="FXPanel for Reaper">
+      <version name="2.0.0" author="Alexander Shchukin" time="2026-12-18T10:49:46Z">
         <source platform="darwin" file="reaper_fxpanel.dylib">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/native/reaper_fxpanel.dylib</source>
         <source platform="win64" file="reaper_fxpanel-x64.dll">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/native/reaper_fxpanel-x64.dll</source>
         <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/comp.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/comp.jpg</source>
@@ -78,7 +79,7 @@
       <metadata>
         <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}}
 \widowctrl\hyphauto
-{\pard \ql \f0 \sa180 \li0 \fi0 \b \fs32 FXPanel for Reaper (native)\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \b \fs32 FXPanel for Reaper\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 Quick-access floating panel for adding your favorite FX to tracks in REAPER \emdash  drag-and-drop layout, per-button images, and a built-in FX browser.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 This is the native version: a REAPER extension with its own window. It does not need ReaImGui. After installing, restart REAPER and run the action {\b FXPanel: Show/hide panel\b0}.\par}
 {\pard \ql \f0 \sb240 \sa120 \li0 \fi0 \b \fs30 Requirements\fs24\b0\par}

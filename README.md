@@ -79,9 +79,15 @@ Nothing else is needed: FXPanel is a single extension file.
 - macOS — [reaper_fxpanel.dylib](https://github.com/sashsvamir/reaper-fxpanel/releases/latest/download/reaper_fxpanel.dylib)
 - Windows — [reaper_fxpanel-x64.dll](https://github.com/sashsvamir/reaper-fxpanel/releases/latest/download/reaper_fxpanel-x64.dll)
 
-**2. Put it into REAPER's `UserPlugins` folder** — in REAPER: Options → Show REAPER resource path in explorer/finder → open `UserPlugins` → drop the file there.
+**2. Put it into REAPER's `UserPlugins` folder:**
 
-**3. Restart REAPER and open the panel** — Actions → Show action list → search for **FXPanel: Show/hide panel** → double-click to run. Optionally assign a keyboard shortcut or add it to a toolbar (right-click a toolbar button → Customize toolbar).
+- In REAPER, open Options → Show REAPER resource path in explorer/finder
+- Open the `UserPlugins` folder and drop the file there
+
+**3. Restart REAPER and open the panel:**
+
+- Actions → Show action list → search for **FXPanel: Show/hide panel** → double-click to run
+- Optionally assign a keyboard shortcut or add it to a toolbar (right-click a toolbar button → Customize toolbar)
 
 The Windows build is brand new — if something is off, please report it in the [forum thread](https://forum.cockos.com/showthread.php?p=2948561).
 

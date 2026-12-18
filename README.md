@@ -69,8 +69,6 @@ Attach a custom image to each button (JPEG/PNG supported), or choose from built-
 - **REAPER 7+**
 - **macOS 11+** (Apple silicon and Intel) or **Windows 10/11 (64-bit)**
 
-Nothing else is needed: FXPanel is a single extension file.
-
 
 ## Install
 

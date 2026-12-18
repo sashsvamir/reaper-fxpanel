@@ -69,28 +69,28 @@ Attach a custom image to each button (JPEG/PNG supported), or choose from built-
 - **REAPER 7+**
 - **macOS 11+** (Apple silicon and Intel) or **Windows 10/11 (64-bit)**
 
-Nothing else is needed: FXPanel is a native REAPER extension with its own window. (On Linux, use the [script version](#script-version).)
+Nothing else is needed: FXPanel is a single extension file.
 
 
 ## Install
 
-**1. Install ReaPack** (if you don't have it) — [download](https://reapack.com) · [installation guide](https://reapack.com/user-guide#installation).
+**1. Download the file for your system:**
 
-**2. Add FXPanel repository** — Extensions → ReaPack → Import repositories → paste this URL:
-```
-https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/index.xml
-```
+- macOS — [reaper_fxpanel.dylib](https://github.com/sashsvamir/reaper-fxpanel/releases/latest/download/reaper_fxpanel.dylib)
+- Windows — [reaper_fxpanel-x64.dll](https://github.com/sashsvamir/reaper-fxpanel/releases/latest/download/reaper_fxpanel-x64.dll)
 
-**3. Install FXPanel** — Extensions → ReaPack → Browse packages → search for **FXPanel** → right-click **FXPanel for Reaper** (type: Extension) → Install → Apply → restart REAPER.
+**2. Put it into REAPER's `UserPlugins` folder** — in REAPER: Options → Show REAPER resource path in explorer/finder → open `UserPlugins` → drop the file there.
 
-**4. Open the panel** — Actions → Show action list → search for **FXPanel: Show/hide panel** → double-click to run. Optionally assign a keyboard shortcut or add it to a toolbar (right-click a toolbar button → Customize toolbar).
+**3. Restart REAPER and open the panel** — Actions → Show action list → search for **FXPanel: Show/hide panel** → double-click to run. Optionally assign a keyboard shortcut or add it to a toolbar (right-click a toolbar button → Customize toolbar).
 
 The Windows build is brand new — if something is off, please report it in the [forum thread](https://forum.cockos.com/showthread.php?p=2948561).
+
+Prefer ReaPack, or need the older script version (Linux)? See [INSTALL_REAPACK.md](INSTALL_REAPACK.md).
 
 
 ## Updates
 
-FXPanel checks for a new version once a day by downloading the public package index from this repository — nothing is sent. When an update is out, an update icon (two circular arrows) appears in the panel's menu bar next to the ♥: click it to update through ReaPack, then restart REAPER.
+FXPanel checks for a new version once a day by downloading the public package index from this repository — nothing is sent. When an update is out, an update icon (two circular arrows) appears in the panel's menu bar next to the ♥: click it for the download link — replace the file in `UserPlugins` with the new one and restart REAPER. (Installed through ReaPack? The same icon updates it in one click.)
 
 
 ## Usage statistics
@@ -104,25 +104,3 @@ This panel is free. If it saves you time, you can support development on
 [Gumroad](https://9938631577640.gumroad.com/l/gkkgxj?utm_source=github&utm_medium=readme).
 
 Discussion and feedback: [REAPER forum thread](https://forum.cockos.com/showthread.php?p=2948561#post2948561).
-
-
-## Script version
-
-<details>
-<summary>The older ReaScript (Lua) version — for Linux, or if you already use it</summary>
-
-<br>
-
-The same panel as a ReaScript. It needs the **ReaImGui** extension and shares buttons, settings and the supporter license with the native version, so you can switch at any time.
-
-**1.** Install ReaPack and add the FXPanel repository (steps 1 and 2 above).
-
-**2. Install ReaImGui** — Extensions → ReaPack → Browse packages → search for **ReaImGui** → Install → restart REAPER.
-
-**3. Install the script** — Extensions → ReaPack → Browse packages → search for **FXPanel** → install **FXPanel for Reaper (script version)** → Apply.
-
-**4. Open the panel** — Actions → Show action list → search for **FXPanel** → run the script **FXPanel.lua**.
-
-After an update of the script version, reopen the panel instead of restarting REAPER.
-
-</details>

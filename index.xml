@@ -2,7 +2,7 @@
 <index version="1" name="FXPanel">
   <category name="FXPanel">
     <reapack name="FXPanel.lua" type="script" desc="FXPanel for Reaper (script version)">
-      <version name="1.0.18" author="Alexander Shchukin" time="2026-12-18T10:49:46Z">
+      <version name="1.0.18" author="Alexander Shchukin" time="2026-12-18T11:35:30Z">
         <source main="main">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel.lua</source>
         <source file="dist/Data/main.lua">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/dist/Data/main.lua</source>
         <source file="FXPanel_defaults/comp.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/comp.jpg</source>
@@ -42,39 +42,9 @@
       </metadata>
     </reapack>
     <reapack name="reaper_fxpanel.ext" type="extension" desc="FXPanel for Reaper">
-      <version name="2.0.0" author="Alexander Shchukin" time="2026-12-18T10:49:46Z">
+      <version name="2.0.1" author="Alexander Shchukin" time="2026-12-18T11:35:30Z">
         <source platform="darwin" file="reaper_fxpanel.dylib">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/native/reaper_fxpanel.dylib</source>
         <source platform="win64" file="reaper_fxpanel-x64.dll">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/native/reaper_fxpanel-x64.dll</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/comp.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/comp.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/delay.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/delay.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/eq.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/eq.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/eq2.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/eq2.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/granular.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/granular.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/reverb.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/reverb.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/sampler.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/sampler.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/saturation.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/saturation.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/spread.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/spread.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/stereo.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/stereo.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/tape.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/tape.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/vu.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/vu.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/wave.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/wave.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/wavetable.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/wavetable.jpg</source>
-        <source platform="darwin" type="data" file="FXPanel/FXPanel_defaults/wide.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/wide.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/comp.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/comp.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/delay.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/delay.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/eq.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/eq.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/eq2.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/eq2.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/granular.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/granular.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/reverb.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/reverb.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/sampler.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/sampler.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/saturation.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/saturation.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/spread.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/spread.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/stereo.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/stereo.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/tape.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/tape.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/vu.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/vu.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/wave.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/wave.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/wavetable.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/wavetable.jpg</source>
-        <source platform="win64" type="data" file="FXPanel/FXPanel_defaults/wide.jpg">https://raw.githubusercontent.com/sashsvamir/reaper-fxpanel/main/FXPanel_defaults/wide.jpg</source>
       </version>
       <metadata>
         <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}}

@@ -13,6 +13,13 @@ drag-and-drop layout, per-button images, and a built-in FX browser.
 
 ## Features
 
+#### Drop any plugin onto the active track — click or drag, whichever feels faster:
+
+![Drop any plugin onto the active track](gif/Timeline%20-%203%20add%20to%20track.gif)
+
+<br>
+
+
 #### Launch from any toolbar button or keyboard shortcut:
 
 ![Launch the panel from any toolbar button or keyboard shortcut](gif/Timeline%20-%201%20open%20panel.gif)
@@ -25,13 +32,6 @@ drag-and-drop layout, per-button images, and a built-in FX browser.
 Attach a custom image to each button (JPEG/PNG supported), or choose from built-in icons.
 
 ![Add plugins with custom images or built-in icons](gif/Timeline%20-%202%20create%20btn.gif)
-
-<br>
-
-
-#### Drop any plugin onto the active track — click or drag, whichever feels faster:
-
-![Drop any plugin onto the active track](gif/Timeline%20-%203%20add%20to%20track.gif)
 
 <br>
 
@@ -80,7 +80,7 @@ Attach a custom image to each button (JPEG/PNG supported), or choose from built-
 **2. Put it into REAPER's `UserPlugins` folder:**
 
 - In REAPER, open Options → Show REAPER resource path in explorer/finder
-- Open the `UserPlugins` folder and drop the file there
+- Open the **`UserPlugins`** folder and drop the file there
 
 **3. Restart REAPER and open the panel:**
 

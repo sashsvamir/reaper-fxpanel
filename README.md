@@ -77,10 +77,10 @@ Attach a custom image to each button (JPEG/PNG supported), or choose from built-
 - macOS — [reaper_fxpanel.dylib](https://github.com/sashsvamir/reaper-fxpanel/releases/latest/download/reaper_fxpanel.dylib)
 - Windows — [reaper_fxpanel-x64.dll](https://github.com/sashsvamir/reaper-fxpanel/releases/latest/download/reaper_fxpanel-x64.dll)
 
-**2. Put it into REAPER's `UserPlugins` folder:**
+**2. Put it into the `REAPER/UserPlugins/` folder:**
 
 - In REAPER, open Options → Show REAPER resource path in explorer/finder
-- Open the **`UserPlugins`** folder and drop the file there
+- Open the **`UserPlugins`** folder there and drop the file into it
 
 **3. Restart REAPER and open the panel:**
 
